@@ -17,6 +17,7 @@
       url = "github:thomashoneyman/purescript-overlay";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+    sops-nix.url = "github:Mic92/sops-nix";
   };
 
   outputs =
@@ -25,6 +26,7 @@
       nixpkgs,
       nixos-wsl,
       home-manager,
+      sops-nix,
       ...
     }:
     let
@@ -38,6 +40,7 @@
           modules = [
             ./configuration.nix
             nixos-wsl.nixosModules.default
+            sops-nix.nixosModules.default
             {
               system.stateVersion = "25.11";
               wsl.enable = true;

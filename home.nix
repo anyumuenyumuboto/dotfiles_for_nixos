@@ -396,6 +396,7 @@ in
   };
 
   home.packages = with pkgs; [
+    age
     aider-chat
     bat
     bottom
@@ -417,6 +418,7 @@ in
     pijul
     playwright-test
     ripgrep
+    sops
     translate-shell
     trash-cli
     tree
