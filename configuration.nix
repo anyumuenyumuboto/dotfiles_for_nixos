@@ -76,7 +76,7 @@
     # age.sshKeyPaths = [ "/etc/ssh/ssh_host_ed25519_key" ];
 
     secrets."ssh-keys" = {
-      owner = "nixos";   # StrictModes と読み取り権限のためユーザー所有に
+      owner = "nixos"; # StrictModes と読み取り権限のためユーザー所有に
       mode = "0400";
     };
   };

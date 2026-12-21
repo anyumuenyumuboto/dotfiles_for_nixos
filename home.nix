@@ -408,12 +408,14 @@ in
     gitleaks
     gnumake
     go-task
+    herdr
     husky
     lazygit
     llama-cpp
     nixfmt
     nixfmt-tree
     nodejs_24
+    opencode
     opencommit
     pijul
     playwright-test
